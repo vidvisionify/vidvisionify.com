@@ -2,8 +2,8 @@
 publish: true
 draft: "true"
 created: 2026-07-15T02:19:08.389-05:00
-modified: 2026-09-30T00:52:32.803-05:00
-published: 2026-09-30T00:52:32.803-05:00
+modified: 2026-11-15T20:31:57.904-06:00
+published: 2026-11-15T20:31:57.904-06:00
 tags:
   - VRChat
 ---
@@ -46,6 +46,9 @@ https://x.com/pnnrn/status/2069572888194330881
 
 Animation Editor
 https://yergoddamnright.gumroad.com/l/anim-editor
+
+Adding more slots to Poi
+https://x.com/luwke/status/2038994749479428096
 
 ## Personal Essentials
 

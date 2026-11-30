@@ -9,7 +9,11 @@ March 2025, I was excited to see a new era of Madeon's music was approaching wit
 
 That being said, the wait for this album has been long and grueling.
 
-#### Personal Ranking
+---
+
+If I were to show someone part of the live performance to get them to _"get it"_? Go watch the very start through _Car Crash Baby_. Incredible visuals and a wicked live mix.
+
+#### Personal Album Ranking
 
 1. Car Crash Baby
 2. Somebody Else

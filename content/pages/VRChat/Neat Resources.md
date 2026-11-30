@@ -1,14 +1,17 @@
 https://kenney.nl/assets
+https://www.thebasemesh.com/
 
 ## 🎨 Texturing
 
 - https://teald.app/ - Substance painter replacement in browser
+- https://store.steampowered.com/app/4776250/PawPaint/
 - https://puszke.itch.io/pucks-texture-ripper
 - https://github.com/Yeusepe/Universal-Painter-Files
 
 ### 🧊 PBR Materials
 
 - [Polyhaven](https://polyhaven.com/)
+- ambientcg
 - https://rodzilla.itch.io/material-maker
 - https://foxh3ad.itch.io/foxtexcom - Very DOOM/Source Engine-like textures
 -

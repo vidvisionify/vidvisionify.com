@@ -25,11 +25,16 @@
 - _Sept 25th_ - San Holo (True Love In A Made Up World) @ Radius, Chicago, IL
 - _Nov 21&#x73;_&#x74; - Madeon (Victory Live) @ Radius, Chicago, IL
 
+**2027**
+
+- _Jan XXth_ - Ninajirachi @ Radius, Chicago, IL
+- _Mar XXth_ - Porter Robinson & Ninajirachi @ Red Rocks
+
 ## 👥 Conventions
 
-- 🦝 **[[Midwest Furfest Survival Guide|Midwest Furfest]]** - _2022, 2023, 2024, 2025_
+- 🦝 **[[Midwest Furfest Survival Guide|Midwest Furfest]]** - _2022, 2023, 2024, 2025, 2026_
 
-- 🍑 **Furry Weekend Atlanta** - _2023, 2024, 2025_
+- 🍑 **Furry Weekend Atlanta** - _2023, 2024, 2025, 2027_
 
 - 🏙️ **Anthrocon** - _[[Anthrocon|2026]]_
 

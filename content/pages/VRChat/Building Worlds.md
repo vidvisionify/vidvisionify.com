@@ -2,8 +2,8 @@
 publish: true
 draft: "false"
 created: 2026-07-15T02:19:08.393-05:00
-modified: 2026-09-27T05:51:39.682-05:00
-published: 2026-09-27T05:51:39.682-05:00
+modified: 2026-10-25T21:21:47.607-05:00
+published: 2026-10-25T21:21:47.607-05:00
 tags:
   - VRChat
 ---
@@ -30,6 +30,7 @@ Listen, I'm terrible at writing. Here's a collection of guides I know about/have
 
 - https://wiki.virtualabs.cloud/guide-hub - Should be fairly up to date
 - "[_Building Worlds for VRChat_](https://vrchat.com/home/world/wrld_addcb652-d59b-4b73-a5a8-669e9bb27c9c/info)" By [Triforceguard](https://vrchat.com/home/user/usr_be00963f-2cf4-4f78-a3cb-05b1832f47a0)"
+- "[An Introduction to Lighting in Unity](https://www.youtube.com/watch?v=md8EJUn72u8)" by MyroP
 
 > [!NOTE] _"The only way to begin is by beginning..."_
 > A great place to start is [this YouTube Playlist by Iconoclass](https://www.youtube.com/playlist?list=PLPdWkxUSZ65Fp6ICrU7mIq1znAfPwMhNZ), and his video tutorials.
@@ -41,6 +42,7 @@ Listen, I'm terrible at writing. Here's a collection of guides I know about/have
 
 ## 🤔 Things to Consider
 
+- Check out _[Evalka's Creating for the Human](https://evalkavrc.wordpress.com/2025/10/04/creating-for-humans/)_ article.
 - Building an indoor space is much easier.
 - Blocking out spaces then add detail https://x.com/Swiftdeath918/status/2068721412286849105
   - Forces you to 'trust the process'

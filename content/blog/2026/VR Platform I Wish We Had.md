@@ -12,3 +12,11 @@ If I somehow had _a ridiculous amount of resources_ or could just _will_ a socia
 - World settings as part of the main menu
 
 Overall, listening and watching the community.
+
+https://bsky.app/profile/pixelcat.wtf/post/3myzhxk4w3k2m
+
+- polls/democracy
+- travel parties
+- peer to peer networking
+- be able to upload avatar 'alternates'
+- list vrchat alternates
