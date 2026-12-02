@@ -3,8 +3,8 @@ publish: true
 aliases:
   - index
 created: 2026-07-15T02:19:06.077-05:00
-modified: 2026-07-20T19:22:00.630-05:00
-published: 2026-07-20T19:22:00.630-05:00
+modified: 2026-12-02T07:24:25.610-06:00
+published: 2026-12-02T07:24:25.610-06:00
 tags:
   - meta
 ---
@@ -13,7 +13,9 @@ tags:
 
 I am [[#furry]] garbage that occasionally builds [[worlds]] in [[VRChat.]] I know a bit about live video production, but I very rarely live stream. By turning my old computer into a [[TARDIS NAS|home server]], I also explore the world of home automation with Home Assistant. I guess I also play games sometimes.
 
-> [!info] This is my personal digital garden. 🪴 Think of it as a website/blog/wiki-thing. It is [[vidvisionify.com|built using Quartz]], and I write in Obsidian. I'm terrible about actually finishing pages though.
+> [!info] This is my personal digital garden. 🪴
+> Think of it as a website/blog/wiki-thing. It is [[vidvisionify.com|built using Quartz]], and I write in Obsidian.
+> I'm terrible about actually finishing pages though.
 
 ![[_imgs/banner_vid_working.png]]
 
@@ -24,6 +26,8 @@ I am [[#furry]] garbage that occasionally builds [[worlds]] in [[VRChat.]] I kno
 
 ## 📝 Recent [[Blog|Blog Posts]]
 
+- [[AI in VRChat]]
+- [[Indie Animation]]
 - [[Anthrocon]]
 
 > [!caution] If this isn't what you are looking for, you should look [elsewhere.](http://raichu.lol)

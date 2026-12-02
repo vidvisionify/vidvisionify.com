@@ -1,18 +1,20 @@
 - Bracing for some major life changes that are coming.
 - Making [[Audacity Posters]] and joining the events after work.
-- Hanging around [[Unus Annus Musicae]] when I can, before it's gone.
-- Adding to / polishing [[Groove Garage]]
+- Quickly trying to finish the finale for [[Unus Annus Musicae]]
+- Considering moving the [[Groove Garage]] to Resonite.
 - Writing pages for [[vidvisionify.com|this very website.]]
 
 ## 🎮 Playing
 
-- It is, kinda, the Minecraft phase.
-  - More specifically, heavily modded with Cobblemon and Create Aeronautics
+- It is not the Minecraft phase.
+  - Still paying for the heavily modded with Cobblemon and Create Aeronautics
+  - Also have a vanilla server running on my NAS that I run around in occasionally.
 
 ## 📺 Watching
 
-- [False Memory](https://www.youtube.com/watch?v=yfz2c9LE6ew)
-- Jet Lag: The Game Japanorama
+- DIG
+- Jet Lag: The Game
+- TBSkyen
 
 ##### 👀 Waiting for...
 
