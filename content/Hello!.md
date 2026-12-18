@@ -3,8 +3,8 @@ publish: true
 aliases:
   - index
 created: 2026-07-15T02:19:06.077-05:00
-modified: 2026-12-02T07:24:25.610-06:00
-published: 2026-12-02T07:24:25.610-06:00
+modified: 2026-12-18T12:16:42.392-06:00
+published: 2026-12-18T12:16:42.392-06:00
 tags:
   - meta
 ---
@@ -17,7 +17,7 @@ I am [[#furry]] garbage that occasionally builds [[worlds]] in [[VRChat.]] I kno
 > Think of it as a website/blog/wiki-thing. It is [[vidvisionify.com|built using Quartz]], and I write in Obsidian.
 > I'm terrible about actually finishing pages though.
 
-![[_imgs/banner_vid_working.png]]
+![[_imgs/vid_troubleslate.png|506]]
 
 ## 📓 Featured [[Pages]] + [[Projects]]
 
