@@ -76,4 +76,6 @@ AND NOW, A collection of websites with user-generated-content that have implemen
 
 The difficulty of moving communities
 
+Resonite though did the AI tagging RIGHT!
+
 TLDR; VRChat's lack of action on AI terrifies me, and I'm looking to spend more time in Resonite or ChilloutVR instead in 2027.

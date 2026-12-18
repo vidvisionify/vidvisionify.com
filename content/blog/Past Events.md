@@ -27,7 +27,7 @@
 
 **2027**
 
-- _Jan XXth_ - Ninajirachi @ Radius, Chicago, IL
+- _Jan 11th_ - Ninajirachi @ Radius, Chicago, IL
 - _Mar XXth_ - Porter Robinson & Ninajirachi @ Red Rocks
 
 ## 👥 Conventions

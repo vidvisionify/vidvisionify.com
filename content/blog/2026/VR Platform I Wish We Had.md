@@ -19,4 +19,5 @@ https://bsky.app/profile/pixelcat.wtf/post/3myzhxk4w3k2m
 - travel parties
 - peer to peer networking
 - be able to upload avatar 'alternates'
+- shared homes
 - list vrchat alternates
